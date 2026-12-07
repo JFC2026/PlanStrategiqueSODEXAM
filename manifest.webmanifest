@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Plan stratégique 2026-2030 de la SODEXAM",
+  "short_name": "PS 26-30",
+  "description": "Synthèse grand public du Plan stratégique 2026-2030 de la SODEXAM : vision, 8 axes, objectifs 2030 et budget. Consultable hors ligne.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./?source=app",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#E97132",
+  "categories": ["government", "business", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Les 8 axes", "url": "./#axes", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Objectifs 2030", "url": "./#cibles", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Budget", "url": "./#budget", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
